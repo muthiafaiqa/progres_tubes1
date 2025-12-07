@@ -8,18 +8,21 @@
                 
                 <div class="form-box login">
                     <h2 class="title animation" style="--i:0; --j:21">Login</h2>
-                    <form id="formLoginBaru">
+                    
+                    <form action="index.php?page=auth_login" method="POST">
                         <div class="input-box animation" style="--i:1; --j:22">
-                            <input type="text" required>
+                            <input type="text" name="username" required>
                             <label>Username / Email</label>
                             <i class='bx bxs-user'></i>
                         </div>
                         <div class="input-box animation" style="--i:2; --j:23">
-                            <input type="password" required>
+                            <input type="password" name="password" required>
                             <label>Password</label>
                             <i class='bx bxs-lock-alt'></i>
                         </div>
-                        <button type="submit" class="btn-animation animation" style="--i:3; --j:24">Login</button>
+                        
+                        <button type="submit" name="login_btn" class="btn-animation animation" style="--i:3; --j:24">Login</button>
+                        
                         <div class="linkTxt animation" style="--i:5; --j:25">
                             <p>Belum punya akun? <a href="#" class="register-link">Sign Up</a></p>
                         </div>
@@ -33,23 +36,23 @@
         
                 <div class="form-box register">
                     <h2 class="title animation" style="--i:17; --j:0">Sign Up</h2>
-                    <form id="formRegisterBaru">
+                    <form action="index.php?page=auth_register" method="POST">
                         <div class="input-box animation" style="--i:18; --j:1">
-                            <input type="text" required>
+                            <input type="text" name="reg_username" required>
                             <label>Username</label>
                             <i class='bx bxs-user'></i>
                         </div>
                         <div class="input-box animation" style="--i:19; --j:2">
-                            <input type="email" required>
+                            <input type="email" name="reg_email" required>
                             <label>Email</label>
                             <i class='bx bxs-envelope'></i>
                         </div>
                         <div class="input-box animation" style="--i:20; --j:3">
-                            <input type="password" required>
+                            <input type="password" name="reg_password" required>
                             <label>Password</label>
                             <i class='bx bxs-lock-alt'></i>
                         </div>
-                        <button type="submit" class="btn-animation animation" style="--i:21;--j:4">Sign Up</button>
+                        <button type="submit" name="register_btn" class="btn-animation animation" style="--i:21;--j:4">Sign Up</button>
                         <div class="linkTxt animation" style="--i:22; --j:5">
                             <p>Sudah punya akun? <a href="#" class="login-link">Login</a></p>
                         </div>
@@ -58,7 +61,7 @@
         
                 <div class="info-text register">
                     <h2 class="animation" style="--i:17; --j:0;">Join VOLT!</h2>
-                    <p class="animation" style="--i:18; --j:1;">Daftar sekarang untuk akses database lengkap & fitur anonim.</p>
+                    <p class="animation" style="--i:18; --j:1;">Daftar sekarang untuk menjadi member.</p>
                 </div>
             </div>
         </div>
@@ -70,12 +73,6 @@
         <div class="modal-content p-4 text-center" style="background: white !important;">
             <div class="modal-body">
                 <div class="mb-3"><i class="fa-solid fa-circle-check text-success display-4"></i></div>
-                <h3 class="fw-bold">Halo, Budi! 👋</h3>
-                <p class="text-muted">Senang melihatmu kembali.</p>
-                <div class="bg-light p-3 rounded mt-3">
-                    <h6 class="fw-bold text-primary">🔓 Akses Full Database</h6>
-                    <small>Data kecepatan WiFi sekarang terbuka.</small>
-                </div>
                 <button class="btn btn-volt mt-4" data-bs-dismiss="modal">Mulai Jelajah Spot 🚀</button>
             </div>
         </div>
