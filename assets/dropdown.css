@@ -1,0 +1,51 @@
+.dropdown-menu {
+    z-index: 1050 !important; /* Wajib tinggi biar gak ketutup */
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* Bayangan halus */
+    padding: 10px;
+    background-color: white;
+    margin-top: 10px; /* Jarak dikit dari tombolnya */
+    
+    /* Animasi Muncul */
+    animation: slideUpFade 0.3s ease forwards;
+    opacity: 0;
+    transform: translateY(10px);
+}
+
+/* 2. Item di dalam Dropdown (Linknya) */
+.dropdown-item {
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-weight: 500;
+    color: #333;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Jarak antara ikon dan teks */
+}
+
+/* 3. Efek Pas Kursor Nempel (Hover) */
+.dropdown-item:hover {
+    background-color: #f3f4f6; /* Abu-abu muda */
+    color: #4F46E5;            /* Warna Ungu Volt */
+    transform: translateX(5px); /* Geser kanan dikit */
+}
+
+/* 4. Garis Pembatas (Divider) */
+.dropdown-divider {
+    border-top: 1px solid #eee;
+    margin: 8px 0;
+}
+
+/* 5. Definisi Animasi */
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
