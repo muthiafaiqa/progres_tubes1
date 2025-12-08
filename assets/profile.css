@@ -1,0 +1,134 @@
+.profile-container {
+    max-width: 800px;
+    margin: 100px auto 50px auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+}
+
+.profile-left {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    width: 35%;
+    padding: 40px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-img-box {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,0.2);
+    overflow: hidden;
+    margin-bottom: 20px;
+    position: relative;
+    background: #fff;
+}
+
+.profile-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.btn-upload-custom {
+    background: #ffb703;
+    color: #1a1a2e;
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    display: inline-block;
+    margin-top: -20px;
+    position: relative;
+    z-index: 2;
+    transition: 0.3s;
+    border: 2px solid #1a1a2e;
+}
+
+.btn-upload-custom:hover {
+    transform: scale(1.05);
+    background: #ffca3a;
+}
+
+.profile-right {
+    width: 65%;
+    padding: 40px;
+}
+
+.profile-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.form-group-custom {
+    margin-bottom: 20px;
+}
+
+.form-label-custom {
+    display: block;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.custom-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fcfcfc;
+    transition: 0.3s;
+}
+
+.custom-input:focus {
+    border-color: #1a1a2e;
+    outline: none;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(26, 26, 46, 0.1);
+}
+
+.btn-save-custom {
+    background: #1a1a2e;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.btn-save-custom:hover {
+    background: #2a2a4e;
+}
+
+@media (max-width: 768px) {
+    .profile-container {
+        flex-direction: column;
+        margin: 80px 20px;
+    }
+    .profile-left, .profile-right {
+        width: 100%;
+    }
+    .profile-left {
+        padding: 30px;
+    }
+}
